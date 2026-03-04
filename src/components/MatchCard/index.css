@@ -1,0 +1,27 @@
+/* Write your CSS here */
+.match-card {
+  background-color: #475569;
+  border-radius: 10px;
+  margin: 10px;
+  padding: 15px;
+  width: 205px;
+  text-align: center;
+  color: white;
+}
+
+.match-card-logo {
+  width: 80px;
+  height: 80px;
+}
+
+.status {
+  font-weight: bold;
+}
+
+.status-won {
+  color: #00e676;
+}
+
+.status-lost {
+  color: #ff1744;
+}

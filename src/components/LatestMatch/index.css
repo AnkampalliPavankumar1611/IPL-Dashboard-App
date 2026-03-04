@@ -1,0 +1,29 @@
+/* Write your CSS here */
+.latest-match-card {
+  background-color: #334155;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.match-info {
+  flex: 1;
+}
+
+.match-logo {
+  width: 120px;
+  height: 120px;
+}
+
+.extra-info {
+  flex: 1;
+}
+.innings-details {
+  margin: 20px;
+  margin-left: 150px;
+  margin-bottom: 5px;
+}

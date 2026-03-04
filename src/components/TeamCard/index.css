@@ -1,0 +1,29 @@
+/* Write your CSS here */
+.team-card {
+  background-color: #475569;
+  border-radius: 10px;
+  margin: 10px;
+  width: 300px;
+  text-align: center;
+  padding: 10px;
+}
+.image-conatiner {
+  display: flex;
+  align-items: center;
+}
+.team-link {
+  text-decoration: none;
+  color: white;
+}
+
+.team-logo {
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+}
+
+.team-name {
+  margin-top: 10px;
+  font-weight: bold;
+  margin: 10px;
+}
